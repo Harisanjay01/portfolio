@@ -1,0 +1,290 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harisanjay J | Full Stack Developer</title>
+    <meta name="description"
+        content="Portfolio of Harisanjay J, a Full Stack Developer specializing in React, Node.js, and scalable web solutions.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@300;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+
+<body>
+    <!-- Animated Starfield -->
+    <div class="stars" id="stars-container"></div>
+
+    <!-- Space Travel Objects -->
+    <div class="space-objects">
+        <!-- Planets -->
+        <div class="planet planet-1"></div>
+        <div class="planet planet-2"></div>
+        <div class="planet planet-3"></div>
+        <div class="planet planet-4"></div>
+
+        <!-- Rockets -->
+        <div class="space-rocket rocket-1"></div>
+        <div class="space-rocket rocket-2"></div>
+        <div class="space-rocket rocket-3"></div>
+
+        <!-- Satellites -->
+        <div class="satellite satellite-1"></div>
+        <div class="satellite satellite-2"></div>
+
+        <!-- Asteroids -->
+        <div class="asteroid asteroid-1"></div>
+        <div class="asteroid asteroid-2"></div>
+        <div class="asteroid asteroid-3"></div>
+    </div>
+
+    <div class="cursor-dot" data-cursor-dot></div>
+    <div class="cursor-outline" data-cursor-outline></div>
+
+    <nav class="navbar">
+        <div class="logo">HJ<span class="accent">.</span></div>
+        <ul class="nav-links">
+            <li><a href="#about" class="hover-target">About</a></li>
+            <li><a href="#projects" class="hover-target">Projects</a></li>
+            <li><a href="#resume" class="hover-target">Resume</a></li>
+            <li><a href="#contact" class="hover-target">Contact</a></li>
+        </ul>
+        <div class="hamburger hover-target">
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <main>
+        <section id="hero">
+            <div class="bento-grid">
+                <div class="bento-card bento-profile hover-target">
+                    <div class="image-container">
+                        <img src="assets/profile.png" alt="Harisanjay J">
+                        <div class="cosmic-overlay"></div>
+                    </div>
+                </div>
+
+                <div class="bento-card bento-intro hover-target">
+                    <p class="greeting">Hello, I'm</p>
+                    <h1 class="glitch" data-text="Harisanjay J">Harisanjay J</h1>
+                    <h2 class="subtitle">Full Stack Developer</h2>
+                </div>
+
+                <div class="bento-card bento-tagline hover-target">
+                    <p class="tagline">Building scalable solutions with <span class="accent">Innovation</span> at the
+                        core.</p>
+                    <div class="planet-decoration"></div>
+                </div>
+
+                <div class="bento-card bento-cta hover-target">
+                    <div class="cta-group">
+                        <a href="#projects" class="btn primary hover-target">View Work</a>
+                        <a href="#contact" class="btn secondary hover-target">Contact Me</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about">
+            <div class="section-header">
+                <span class="section-number">01</span>
+                <h3>About Me</h3>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>
+                        I am a results-driven <strong>Full Stack Developer</strong> with over 1 year of hands-on
+                        experience in building scalable web applications and robust backend solutions.
+                        My expertise lies in <strong>React, Node.js</strong>, and modern database technologies.
+                    </p>
+                    <p>
+                        I have a strong passion for delivering innovative solutions that enhance user experience and
+                        drive business growth.
+                        I thrive in agile environments and am highly skilled in writing efficient code within
+                        established frameworks.
+                    </p>
+                </div>
+                <div class="skills-container">
+                    <h4>Tech Stack</h4>
+                    <div class="skills-list">
+                        <span class="skill-tag hover-target">React.js</span>
+                        <span class="skill-tag hover-target">Node.js</span>
+                        <span class="skill-tag hover-target">JavaScript</span>
+                        <span class="skill-tag hover-target">Python</span>
+                        <span class="skill-tag hover-target">Java</span>
+                        <span class="skill-tag hover-target">MongoDB</span>
+                        <span class="skill-tag hover-target">AWS</span>
+                        <span class="skill-tag hover-target">Tailwind CSS</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <div class="section-header">
+                <span class="section-number">02</span>
+                <h3>Featured Projects</h3>
+            </div>
+            <div class="projects-grid">
+                <article class="project-card hover-target">
+                    <div class="card-content">
+                        <h4>F3-Engine</h4>
+                        <p class="project-type">SaaS Platform | 2024 - Present</p>
+                        <p class="description">
+                            A multi-tenant SaaS application hosted on AWS EC2. Automates e-commerce order processing
+                            (Printing, Packing, Tracking).
+                            Features AI chatbot integration and WhatsApp notifications via Go What’s software.
+                        </p>
+                        <div class="tags">
+                            <span>Node.js</span><span>AWS</span><span>SaaS</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card hover-target">
+                    <div class="card-content">
+                        <h4>Erubuy</h4>
+                        <p class="project-type">Payment Gateway Integration</p>
+                        <p class="description">
+                            A comprehensive payment gateway project focused on secure and efficient transaction
+                            processing.
+                        </p>
+                        <div class="tags">
+                            <span>FinTech</span><span>Security</span><span>API</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card hover-target">
+                    <div class="card-content">
+                        <h4>Excel Comparison Tool</h4>
+                        <p class="project-type">Utility Tool | 2024 - 2025</p>
+                        <p class="description">
+                            Automated tool for courier services to compare weight data and verify AWS numbers,
+                            optimizing logistics operations.
+                        </p>
+                        <div class="tags">
+                            <span>Automation</span><span>Data Analysis</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="resume">
+            <div class="section-header">
+                <span class="section-number">03</span>
+                <h3>Resume</h3>
+            </div>
+
+            <div class="resume-container">
+                <div class="resume-header">
+                    <div class="resume-title">
+                        <h4>Harisanjay J</h4>
+                        <p>Full Stack Developer</p>
+                    </div>
+                    <div class="resume-actions">
+                        <a href="mailto:harisanjay.developer@gmail.com" class="btn small hover-target"></a>
+                        <button id="download-resume" class="btn small outline hover-target">View PDF</button>
+                    </div>
+                </div>
+
+                <div class="resume-body">
+                    <div class="resume-section">
+                        <h5>Experience</h5>
+                        <div class="timeline-item">
+                            <div class="timeline-header">
+                                <h6>Software Developer</h6>
+                                <span class="company">Tech Vaseegrah</span>
+                                <span class="date">May 2024 - Present</span>
+                            </div>
+                            <ul class="timeline-details">
+                                <li>Design and develop scalable web applications using full-stack technologies.</li>
+                                <li>Manage development team, ensuring successful task completion and adherence to SDLC
+                                    best practices.</li>
+                                <li>Deliver client-focused solutions that meet requirements and drive business growth.
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="resume-section">
+                        <h5>Education</h5>
+                        <div class="timeline-item">
+                            <div class="timeline-header">
+                                <h6>Bachelor of Science in Physics</h6>
+                                <span class="company">A.V.V.M Sri Pushpam College, Thanjavur</span>
+                                <span class="date">June 2021 - April 2024</span>
+                            </div>
+                            <p>Major in General Physics | Final CGPA: 7.01</p>
+                        </div>
+                    </div>
+
+                    <div class="resume-section">
+                        <h5>Certifications</h5>
+                        <ul class="cert-list">
+                            <li class="cert-clickable hover-target" id="programming-cert">Programming in C, Core Java,
+                                Python (T4TEQ Software Solutions) <span class="cert-icon">📄</span></li>
+                            <li>Hands-on-Training in Electrical and Electronic system</li>
+                            <li>Embedded system training in micro-controller kit</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="section-header">
+                <span class="section-number">04</span>
+                <h3>Get In Touch</h3>
+            </div>
+            <div class="contact-content">
+                <p>I'm currently available for freelance work and full-time opportunities.</p>
+                <a href="mailto:harisanjay.developer@gmail.com"
+                    class="email-link hover-target">harisanjay.developer@gmail.com</a>
+                <p class="phone">+91 8825474043</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Harisanjay J. Built with <span class="accent">Innovation</span>.</p>
+        <button id="rocket-to-top" class="rocket-btn hover-target" aria-label="Scroll to top">
+            <span class="rocket-icon">🚀</span>
+        </button>
+    </footer>
+
+    <!-- PDF Selection Modal -->
+    <div id="pdf-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal hover-target">&times;</span>
+            <h3>Select Programming Language</h3>
+            <p class="modal-subtitle">Choose which certification PDF to view</p>
+            <div class="pdf-options">
+                <button class="pdf-btn hover-target" data-lang="c">
+                    <span class="pdf-icon">C</span>
+                    <span class="pdf-label">Programming in C</span>
+                </button>
+                <button class="pdf-btn hover-target" data-lang="java">
+                    <span class="pdf-icon">☕</span>
+                    <span class="pdf-label">Core Java</span>
+                </button>
+                <button class="pdf-btn hover-target" data-lang="python">
+                    <span class="pdf-icon">🐍</span>
+                    <span class="pdf-label">Python</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
